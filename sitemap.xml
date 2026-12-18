@@ -6,7 +6,39 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/"/>
-    <image:image><image:loc>https://redyapr.github.io/business-handbook/og-id.png</image:loc></image:image>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/id-beranda.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://redyapr.github.io/business-handbook/car-hunting/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/car-hunting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/car-hunting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/car-hunting/"/>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/id-car-hunting.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://redyapr.github.io/business-handbook/motor-flip/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/motor-flip/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/motor-flip/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/motor-flip/"/>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/id-motor-flip.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://redyapr.github.io/business-handbook/property-takeover/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/property-takeover/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/property-takeover/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/property-takeover/"/>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/id-property-takeover.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://redyapr.github.io/business-handbook/minimarket-property/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/minimarket-property/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/minimarket-property/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/minimarket-property/"/>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/id-minimarket-property.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://redyapr.github.io/business-handbook/en/</loc>
@@ -14,6 +46,38 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/"/>
-    <image:image><image:loc>https://redyapr.github.io/business-handbook/og-en.png</image:loc></image:image>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/en-beranda.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://redyapr.github.io/business-handbook/en/car-hunting/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/car-hunting/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/car-hunting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/car-hunting/"/>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/en-car-hunting.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://redyapr.github.io/business-handbook/en/motor-flip/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/motor-flip/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/motor-flip/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/motor-flip/"/>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/en-motor-flip.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://redyapr.github.io/business-handbook/en/property-takeover/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/property-takeover/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/property-takeover/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/property-takeover/"/>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/en-property-takeover.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://redyapr.github.io/business-handbook/en/minimarket-property/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://redyapr.github.io/business-handbook/minimarket-property/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://redyapr.github.io/business-handbook/en/minimarket-property/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://redyapr.github.io/business-handbook/minimarket-property/"/>
+    <image:image><image:loc>https://redyapr.github.io/business-handbook/og/en-minimarket-property.png</image:loc></image:image>
   </url>
 </urlset>
